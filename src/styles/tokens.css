@@ -1,0 +1,108 @@
+:root {
+  /* Brand Colours */
+  --color-forest-teal: #1A4A45;
+  --color-forest-teal-dark: #0F2E2A;
+  --color-forest-teal-mid: #235550;
+  --color-forest-teal-light: #2D6B64;
+  --color-bright-turquoise: #00E5CC;
+  --color-bright-turquoise-hover: #00CEB8;
+
+  /* Neutrals */
+  --color-charcoal: #1A1A1A;
+  --color-charcoal-80: #333333;
+  --color-charcoal-60: #4D4D4D;
+  --color-surface-1: #F5F7F6;
+  --color-surface-2: #EAEFEE;
+  --color-white: #FFFFFF;
+
+  /* Semantic */
+  --color-positive: #00C896;
+  --color-negative: #FF5A5A;
+  --color-warning: #FFB547;
+  --color-info: #4A9EFF;
+
+  /* Typography */
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.5rem;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.10);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.14);
+
+  /* Layout */
+  --nav-height: 72px;
+  --screen-max: 430px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: var(--font-body);
+  background: var(--color-charcoal);
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app-shell {
+  width: 100%;
+  max-width: var(--screen-max);
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--color-surface-1);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+input {
+  font-family: var(--font-body);
+  outline: none;
+}
