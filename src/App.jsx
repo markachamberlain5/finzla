@@ -5,6 +5,8 @@ import Accounts from './screens/Accounts'
 import Transactions from './screens/Transactions'
 import Insights from './screens/Insights'
 import Profile from './screens/Profile'
+import AddAccount from './screens/AddAccount'
+import SelectAccount from './screens/SelectAccount'
 
 export default function App() {
   return (
@@ -14,6 +16,8 @@ export default function App() {
         <Route path="/onboarding" element={<Onboarding />} />
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/accounts" element={<Accounts />} />
+        <Route path="/add-account" element={<AddAccount />} />
+        <Route path="/select-account" element={<SelectAccount />} />
         <Route path="/transactions" element={<Transactions />} />
         <Route path="/insights" element={<Insights />} />
         <Route path="/profile" element={<Profile />} />

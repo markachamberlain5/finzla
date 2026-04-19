@@ -1,4 +1,5 @@
 import { Plus, RefreshCw, ChevronRight } from 'lucide-react'
+import { useNavigate } from 'react-router-dom'
 import BottomNav from '../components/BottomNav'
 
 const ACCOUNTS = [
@@ -9,6 +10,7 @@ const ACCOUNTS = [
 ]
 
 export default function Accounts() {
+  const navigate = useNavigate()
   const total = ACCOUNTS.reduce((s, a) => s + a.balance, 0)
 
   return (
@@ -75,14 +77,16 @@ export default function Accounts() {
         ))}
 
         {/* Add account */}
-        <button style={{
-          width: '100%', padding: '16px',
-          background: 'var(--color-white)',
-          border: '2px dashed var(--color-surface-2)',
-          borderRadius: 'var(--radius-lg)',
-          display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px',
-          color: 'var(--color-forest-teal)', fontWeight: 600, fontSize: '14px',
-        }}>
+        <button
+          onClick={() => navigate('/add-account')}
+          style={{
+            width: '100%', padding: '16px',
+            background: 'var(--color-white)',
+            border: '2px dashed var(--color-surface-2)',
+            borderRadius: 'var(--radius-lg)',
+            display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px',
+            color: 'var(--color-forest-teal)', fontWeight: 600, fontSize: '14px',
+          }}>
           <Plus size={18} /> Add account
         </button>
       </div>
